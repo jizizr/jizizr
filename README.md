@@ -26,6 +26,8 @@ My blog is powered by [xlog](https://xlog.app), but there are fewer updates due 
 ## Stats
 ![Languages Used](metrics.plugin.languages.svg)
 
+![Stargazers](metrics.plugin.stargazers.svg)
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jizizr&exclude=C%2B%2B&theme=github_dark">

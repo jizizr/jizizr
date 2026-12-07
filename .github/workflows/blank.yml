@@ -35,3 +35,18 @@ jobs:
                   plugin_languages_ignored: c++
                   plugin_languages_limit: 8
                   plugin_languages_details: bytes-size, percentage
+            - name: Stargazers
+              uses: lowlighter/metrics@latest
+              with:
+                  filename: metrics.plugin.stargazers.svg
+                  token: ${{ secrets.GHP01 }}
+                  base: ''
+                  plugin_stargazers: yes
+                  plugin_stargazers_days: 14
+                  plugin_stargazers_charts: yes
+                  plugin_stargazers_charts_type: graph
+                  plugin_repositories: yes
+                  plugin_repositories_starred: 4
+                  plugin_repositories_order: starred
+                  plugin_repositories_affiliations: owner
+                  plugin_repositories_forks: no
