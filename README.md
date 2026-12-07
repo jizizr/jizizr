@@ -24,7 +24,23 @@
 My blog is powered by [xlog](https://xlog.app), but there are fewer updates due to lack of time, sorry!
 
 ## Stats
-[![Languages Used](https://github-readme-stats.vercel.app/api/top-langs/?username=jizizr&hide=c%2B%2B&layout=compact&langs_count=8&card_width=445)](https://github.com/jizizr/github-readme-stats)
+![Languages Used](metrics.plugin.languages.svg)
 
-[![GitHub Trends](https://api.githubtrends.io/user/svg/jizizr/langs?time_range=one_year&theme=classic)](https://api.githubtrends.io/user/svg/jizizr/langs?time_range=one_year&theme=classic)
-[![Github Trends](https://api.githubtrends.io/user/svg/jizizr/repos?time_range=one_year&theme=classic)](https://api.githubtrends.io/user/svg/jizizr/repos?time_range=one_year&theme=classic)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jizizr&exclude=C%2B%2B&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jizizr&exclude=C%2B%2B&theme=github">
+    <img alt="Top Languages by Repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jizizr&exclude=C%2B%2B&theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jizizr&exclude=C%2B%2B&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jizizr&exclude=C%2B%2B&theme=github">
+    <img alt="Top Languages by Commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jizizr&exclude=C%2B%2B&theme=github">
+  </picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jizizr&theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jizizr&theme=github">
+  <img alt="GitHub Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jizizr&theme=github">
+</picture>
